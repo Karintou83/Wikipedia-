@@ -1,0 +1,33 @@
+{{Infobox artifact
+| name          = 散氏盤
+| image         =
+| image_caption =
+| material      = [[青銅]]
+| size          =
+| created       = [[西周]]時代
+| discovered    = [[国立故宮博物院]]
+| id            =
+}}
+
+'''散氏盤'''（さんしばん）は、[[西周]]時代に作られた[[青銅器|青銅]]製の盤（水を受ける大形の器）。'''夨人盤'''（矢人盤）の名でも知られる。器の内側には長文の[[金文]]が鋳込まれており、夨（矢）の国が隣国の散氏に土地を譲渡した経緯と、その境界の確認および誓約の内容が記されている。
+
+銘文は、西周の金文に見られる土地譲渡の記録の中でも最も詳細なものの一つとされ、西周期の土地制度を考える史料として注目されてきた。また、書の古典としても名高く、日本でも[[臨書]]の手本として取り上げられている。
+
+== 脚注 ==
+{{脚注ヘルプ}}
+=== 出典 ===
+{{Reflist|2}}
+
+== 参考文献 ==
+* {{Cite journal |和書 |author=貝塚茂樹 |title=周代の土地制度――とくに新出西周金文を通じて見た |journal=史林 |volume=49 |issue=4 |date=1966-07 |pages=557- |publisher=史学研究会 |url=https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/249886/1/shirin_049_4_557.pdf |ref=貝塚 1966 }}
+* {{Cite book |和書 |author=小川琢治 |chapter=散氏盤地名考 |title=高瀬博士還暦記念 支那学論叢 |date=1928 |pages=217-243 |publisher=弘文堂書房 |url=https://dl.ndl.go.jp/pid/1913944 |ref=小川 1928 }}
+* {{Cite journal |和書 |author=呂靜 |title=中国古代の盟書遺物に関する一考察 |journal=東洋文化研究所紀要 |issue=150 |date=2007-03 |pages=1-47 |publisher=東京大学東洋文化研究所 |doi=10.15083/00026971 |url=https://repository.dl.itc.u-tokyo.ac.jp/records/26980 |ref=呂 2007 }}
+* {{Cite book |和書 |author=石飛博光 |title=大盂鼎 散氏盤 石鼓文 図象銘/権量銘 |date=2018-11 |publisher=芸術新聞社 |series=古典渉猟 石飛博光臨書集 第11集 |url=https://ci.nii.ac.jp/ncid/BB27269981 |ref=石飛 2018 }}
+* {{Cite journal |和書 |author=松井嘉徳 |title=西周土地移譲金文の一考察 |journal=東洋史研究 |volume=43 |issue=1 |date=1984-06 |pages=1-30 |doi=10.14989/153939 |url=https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/153939 |ref=松井 1984 }}
+* {{Cite book |和書 |author=白川静 |title=金文通釈 3上 |series=白川静著作集 別巻 |date=2004 |publisher=平凡社 |url=https://ndlsearch.ndl.go.jp/books/R100000002-I000007459736 |ref=白川 2004 }}<!--都立中央図書館-->
+* {{Cite journal |和書 |author=角田健一 |title=散氏盤の特殊性を再考する |journal=大東書学 |issue=13 |date=2012 |pages=13-29 |publisher=大東文化大学書道学会 |ref=角田 2012 }}<!--国会図書館送り-->
+* {{Cite journal |和書 |author=角田健一 |title=西周金文における字体の多様化について |journal=書学書道史研究 |issue=21 |date=2011 |pages=27-43 |url=https://www.jstage.jst.go.jp/article/shogakushodoshi/2011/21/2011_27/_article/-char/ja |ref=角田 2011 }}<!--多分引用しなさそう-->
+* {{Cite book |和書 |author=野嶋剛 |title=故宮物語 政治の縮図、文化の象徴を語る90話 |date=2016-05 |publisher=勉誠出版 |ref=野嶋 2016 }} <!--都立中央で要確認-->
+
+{{デフォルトソート:さんしはん}}
+[[Category:青銅器]]
